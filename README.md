@@ -144,9 +144,20 @@
 
 ## 🙏 Credits
 
-- **Studio:** **CNTRL.**
-- **Institution:** **Pamantasan ng Lungsod ng Valenzuela (PLV)**
-- **Developer:** [Karl-Gian](https://github.com/Karl-Gian)
-- **Engine & Networking:** Unity (Netcode for GameObjects & Unity Gaming Services)
-- **3D Modeling & Renders:** Blender
-- **Audio / SFX:** Freesound & custom synthesized audio
+**Developed by CNTRL.V** • *Pamantasan ng Lungsod ng Valenzuela (PLV)*
+
+| Role | Name |
+| :--- | :--- |
+| **Project Manager** | Patricia Rheyn Alapar |
+| **Developer & Animator** | [Karl Gian Salaveria](https://github.com/Karl-Gian) |
+| **Artist** | Hannah Manlanat |
+| **Hype & Marketing Crew** | Aiza Macalangcom & Miguel Cayetano |
+| **Team Members** | Charlie P. Librando, Erl John Cerdon, John Michael Romanillos, Sean Decierdo |
+| **Subject Adviser** | Mr. Patrick Francisco |
+
+### 🛠️ Applications & Tools Used
+- **Unity** — Game Engine, Netcode for GameObjects & Unity Gaming Services (Relay / Sessions)
+- **Blender** — 3D Modeling & Board Renders
+- **Freesound** — Sound Effects
+
+<p align="center"><sub>© 2026 CNTRL.V — All Rights Reserved.</sub></p>
