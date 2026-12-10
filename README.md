@@ -32,7 +32,7 @@
 
 **Lihim ng Diwa: Hidden Paths** is a 3D digital board game inspired by **Philippine folklore**. Players roll a physics-driven 3D die to advance across a 60-tile mystical board—climbing enchanted vines, dodging rushing rivers and sticky mud, and playing tactical **Action**, **Trap**, and **Instant** folklore cards to claim victory.
 
-> **This repository hosts the playable builds & showcase.** Download the latest release from the [Releases](https://github.com/Karl-GS/Lihim-ng-Diwa-Hidden-Paths/releases/latest) page.
+> **This repository hosts the playable builds & showcase.** Download the latest release from the [Releases](https://github.com/Karl-Gian/Lihim-ng-Diwa-Hidden-Paths/releases/latest) page.
 
 ---
 
@@ -134,7 +134,7 @@
 
 ## ⬇️ Download & Play
 
-1. Go to the **[Latest Release](https://github.com/Karl-GS/Lihim-ng-Diwa-Hidden-Paths/releases/latest)**.
+1. Go to the **[Latest Release](https://github.com/Karl-Gian/Lihim-ng-Diwa-Hidden-Paths/releases/latest)**.
 2. Download the build for your platform:
    - **Windows (PC):** Download the `.zip`, extract it, and run `LnD Hidden Paths.exe`.
    - **Android:** Download the `.apk` and install it on your device.
@@ -146,7 +146,7 @@
 
 - **Studio:** **CNTRL.**
 - **Institution:** **Pamantasan ng Lungsod ng Valenzuela (PLV)**
-- **Developer:** [Karl-GS](https://github.com/Karl-GS)
+- **Developer:** [Karl-Gian](https://github.com/Karl-Gian)
 - **Engine & Networking:** Unity (Netcode for GameObjects & Unity Gaming Services)
 - **3D Modeling & Renders:** Blender
 - **Audio / SFX:** Freesound & custom synthesized audio
