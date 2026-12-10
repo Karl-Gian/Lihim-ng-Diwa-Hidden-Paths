@@ -16,7 +16,8 @@
   <a href="#-board--tiles">Board & Tiles</a> •
   <a href="#-folklore-cards">Folklore Cards</a> •
   <a href="#-screenshots">Screenshots</a> •
-  <a href="#-download--play">Download & Play</a>
+  <a href="#-download--play">Download & Play</a> •
+  <a href="#-credits">Credits</a>
 </p>
 
 <br />
@@ -138,3 +139,14 @@
    - **Windows (PC):** Download the `.zip`, extract it, and run `LnD Hidden Paths.exe`.
    - **Android:** Download the `.apk` and install it on your device.
 3. Launch the game, choose **Online Multiplayer** or **Pass & Play**, and start playing!
+
+---
+
+## 🙏 Credits
+
+- **Studio:** **CNTRL.**
+- **Institution:** **Pamantasan ng Lungsod ng Valenzuela (PLV)**
+- **Developer:** [Karl-GS](https://github.com/Karl-GS)
+- **Engine & Networking:** Unity (Netcode for GameObjects & Unity Gaming Services)
+- **3D Modeling & Renders:** Blender
+- **Audio / SFX:** Freesound & custom synthesized audio
