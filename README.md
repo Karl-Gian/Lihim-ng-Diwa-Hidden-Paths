@@ -28,7 +28,7 @@
 
 ---
 
-## ✨ Overview
+## Overview
 
 **Lihim ng Diwa: Hidden Paths** is a 3D digital board game inspired by **Philippine folklore**. Players roll a physics-driven 3D die to advance across a 60-tile mystical board—climbing enchanted vines, dodging rushing rivers and sticky mud, and playing tactical **Action**, **Trap**, and **Instant** folklore cards to claim victory.
 
@@ -36,7 +36,7 @@
 
 ---
 
-## 🎮 Features
+## Features
 
 - **Online Multiplayer & Pass-and-Play (2–4 Players):** Host public or private rooms with room codes, ready checks, and live turn-order randomization—or play together on a single device.
 - **20 Unique Philippine Folklore Cards (35-Card Deck):**
@@ -49,7 +49,7 @@
 
 ---
 
-## 🗺️ Board & Tiles
+## Board & Tiles
 
 | Tile | Type | Effect |
 | :---: | :--- | :--- |
@@ -63,9 +63,9 @@
 
 ---
 
-## 🃏 Folklore Cards
+## Folklore Cards
 
-### ⚡ Action Cards (10 Unique • 17 Copies)
+### Action Cards (10 Unique • 17 Copies)
 <div align="center">
 <table>
   <tr>
@@ -85,7 +85,7 @@
 </table>
 </div>
 
-### 🪤 Trap Cards (5 Unique • 10 Copies)
+### Trap Cards (5 Unique • 10 Copies)
 <div align="center">
 <table>
   <tr>
@@ -98,7 +98,7 @@
 </table>
 </div>
 
-### ✨ Instant Cards (5 Unique • 8 Copies)
+### Instant Cards (5 Unique • 8 Copies)
 <div align="center">
 <table>
   <tr>
@@ -113,7 +113,7 @@
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 <div align="center">
 <table>
@@ -132,7 +132,7 @@
 
 ---
 
-## ⬇️ Download & Play
+## Download & Play
 
 1. Go to the **[Latest Release](https://github.com/Karl-Gian/Lihim-ng-Diwa-Hidden-Paths/releases/latest)**.
 2. Download the build for your platform:
@@ -142,9 +142,9 @@
 
 ---
 
-## 🙏 Credits
+## Credits
 
-**Developed by CNTRL.V** • *Pamantasan ng Lungsod ng Valenzuela (PLV)*
+**Developed by CNTRL.V**
 
 | Role | Name |
 | :--- | :--- |
@@ -153,7 +153,6 @@
 | **Artist** | Hannah Manlanat |
 | **Hype & Marketing Crew** | Aiza Macalangcom & Miguel Cayetano |
 | **Team Members** | Charlie P. Librando, Erl John Cerdon, John Michael Romanillos, Sean Decierdo |
-| **Subject Adviser** | Mr. Patrick Francisco |
 
 ### 🛠️ Applications & Tools Used
 - **Unity** — Game Engine, Netcode for GameObjects & Unity Gaming Services (Relay / Sessions)
