@@ -11,13 +11,14 @@
 </p>
 
 <p>
-  <a href="#-overview">Overview</a> •
-  <a href="#-features">Features</a> •
-  <a href="#-board--tiles">Board & Tiles</a> •
-  <a href="#-folklore-cards">Folklore Cards</a> •
-  <a href="#-screenshots">Screenshots</a> •
-  <a href="#-download--play">Download & Play</a> •
-  <a href="#-credits">Credits</a>
+  <a href="#overview">Overview</a> •
+  <a href="#game-design-one-pager">One-Pager</a> •
+  <a href="#features">Features</a> •
+  <a href="#board--tiles">Board & Tiles</a> •
+  <a href="#folklore-cards">Folklore Cards</a> •
+  <a href="#screenshots">Screenshots</a> •
+  <a href="#download--play">Download & Play</a> •
+  <a href="#credits">Credits</a>
 </p>
 
 <br />
@@ -33,6 +34,14 @@
 **Lihim ng Diwa: Hidden Paths** is a 3D digital board game inspired by **Philippine folklore**. Players roll a physics-driven 3D die to advance across a 60-tile mystical board—climbing enchanted vines, dodging rushing rivers and sticky mud, and playing tactical **Action**, **Trap**, and **Instant** folklore cards to claim victory.
 
 > **This repository hosts the playable builds & showcase.** Download the latest release from the [Releases](https://github.com/Karl-Gian/Lihim-ng-Diwa-Hidden-Paths/releases/latest) page.
+
+---
+
+## Game Design One-Pager
+
+<div align="center">
+  <img src="media/game_one_pager.png" alt="Lihim ng Diwa: Hidden Paths — Game Design One-Pager" width="720" />
+</div>
 
 ---
 
