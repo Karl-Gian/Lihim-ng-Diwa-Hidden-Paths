@@ -16,6 +16,7 @@
   <a href="#features">Features</a> •
   <a href="#board--tiles">Board & Tiles</a> •
   <a href="#folklore-cards">Folklore Cards</a> •
+  <a href="#promo-ad">Promo Ad</a> •
   <a href="#screenshots">Screenshots</a> •
   <a href="#download--play">Download & Play</a> •
   <a href="#credits">Credits</a>
@@ -118,6 +119,16 @@
     <td align="center"><img src="media/cards/TiyanaksCry.png" width="145" /><br /><sub><b>Tiyanak's Cry</b> (×1)</sub></td>
   </tr>
 </table>
+</div>
+
+---
+
+## Promo Ad
+
+<div align="center">
+  <video src="https://github.com/Karl-Gian/Lihim-ng-Diwa-Hidden-Paths/raw/main/media/promo_ad.mp4" controls width="720"></video>
+  <br />
+  <sub><a href="media/promo_ad.mp4">Watch / Download Promo Ad (MP4)</a></sub>
 </div>
 
 ---
