@@ -1,0 +1,11 @@
+# Keep large binaries in GitHub Releases, not in git history
+*.zip
+*.rar
+*.7z
+*.apk
+*.aab
+*.exe
+*.pdb
+Builds/
+.DS_Store
+Thumbs.db
