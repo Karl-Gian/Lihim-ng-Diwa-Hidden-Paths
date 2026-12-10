@@ -14,6 +14,7 @@
   <a href="#-overview">Overview</a> •
   <a href="#-features">Features</a> •
   <a href="#-board--tiles">Board & Tiles</a> •
+  <a href="#-folklore-cards">Folklore Cards</a> •
   <a href="#-screenshots">Screenshots</a> •
   <a href="#-download--play">Download & Play</a>
 </p>
@@ -58,6 +59,56 @@
 | <img src="media/tiles/Tile_River.png" width="56" /> | **River Tile** | Washes **DOWN** to an earlier tile (`37→24`, `43→23`, `53→49`, `57→27`, `59→41`). |
 | <img src="media/tiles/Tile_Mud.png" width="56" /> | **Mud Tile** | Costs **2 movement steps** to cross and slows momentum. |
 | <img src="media/tiles/Tile_Finish.png" width="56" /> | **Finish (Tile 60)** | First traveler to reach **Tile 60** wins the match! |
+
+---
+
+## 🃏 Folklore Cards
+
+### ⚡ Action Cards (10 Unique • 17 Copies)
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="media/cards/SantelmosBlaze.png" width="145" /><br /><sub><b>Santelmo's Blaze</b> (×1)</sub></td>
+    <td align="center"><img src="media/cards/AswangsIllusion.png" width="145" /><br /><sub><b>Aswang's Illusion</b> (×2)</sub></td>
+    <td align="center"><img src="media/cards/EarthDwellersGrasp.png" width="145" /><br /><sub><b>Earth-Dweller's Grasp</b> (×3)</sub></td>
+    <td align="center"><img src="media/cards/BerberokasTide.png" width="145" /><br /><sub><b>Berberoka's Tide</b> (×1)</sub></td>
+    <td align="center"><img src="media/cards/TidesOfTheMermaid.png" width="145" /><br /><sub><b>Tides of the Mermaid</b> (×2)</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="media/cards/DiwatasBlessing.png" width="145" /><br /><sub><b>Diwata's Blessing</b> (×1)</sub></td>
+    <td align="center"><img src="media/cards/DwarfsForgiveness.png" width="145" /><br /><sub><b>Dwarf's Forgiveness</b> (×1)</sub></td>
+    <td align="center"><img src="media/cards/ElfsFavour.png" width="145" /><br /><sub><b>Elf's Favour</b> (×2)</sub></td>
+    <td align="center"><img src="media/cards/GnomesMischief.png" width="145" /><br /><sub><b>Gnome's Mischief</b> (×2)</sub></td>
+    <td align="center"><img src="media/cards/BakunawasEclipse.png" width="145" /><br /><sub><b>Bakunawa's Eclipse</b> (×2)</sub></td>
+  </tr>
+</table>
+</div>
+
+### 🪤 Trap Cards (5 Unique • 10 Copies)
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="media/cards/BungisngissLaugh.png" width="145" /><br /><sub><b>Bungisngis's Laugh</b> (×1)</sub></td>
+    <td align="center"><img src="media/cards/DwarfsLand.png" width="145" /><br /><sub><b>Dwarf's Land</b> (×3)</sub></td>
+    <td align="center"><img src="media/cards/KapresTree.png" width="145" /><br /><sub><b>Kapre's Tree</b> (×2)</sub></td>
+    <td align="center"><img src="media/cards/ManananggalsHunt.png" width="145" /><br /><sub><b>Manananggal's Hunt</b> (×1)</sub></td>
+    <td align="center"><img src="media/cards/SwoopOfTheTiktik.png" width="145" /><br /><sub><b>Swoop of the Tiktik</b> (×3)</sub></td>
+  </tr>
+</table>
+</div>
+
+### ✨ Instant Cards (5 Unique • 8 Copies)
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="media/cards/AgimatOfProtection.png" width="145" /><br /><sub><b>Agimat of Protection</b> (×3)</sub></td>
+    <td align="center"><img src="media/cards/BatibatsBurden.png" width="145" /><br /><sub><b>Batibat's Burden</b> (×2)</sub></td>
+    <td align="center"><img src="media/cards/EngkantosBargain.png" width="145" /><br /><sub><b>Engkanto's Bargain</b> (×1)</sub></td>
+    <td align="center"><img src="media/cards/MermaidsLure.png" width="145" /><br /><sub><b>Mermaid's Lure</b> (×1)</sub></td>
+    <td align="center"><img src="media/cards/TiyanaksCry.png" width="145" /><br /><sub><b>Tiyanak's Cry</b> (×1)</sub></td>
+  </tr>
+</table>
+</div>
 
 ---
 
